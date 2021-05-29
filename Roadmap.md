@@ -1,4 +1,4 @@
-## `0.0.1-alpha.1` Preview (May 2021 - June 2021)
+## `0.0.1-alpha.1` MVP (May 2021 - June 2021)
 
 ### 🎉 Early Access Release 早期预览版发布
 
